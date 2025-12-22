@@ -1,0 +1,789 @@
+/* Tipografía Inter de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* Iconos Bootstrap por si necesito en otra parte del sitio */
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+/* Normalización */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* quitamos las viñetas de las listas */
+ul, ol{
+    list-style: none;
+}
+
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    outline: none;
+    box-shadow: none;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+:root{
+    --color-primario-900: #181818;
+    --color-primario-800: #360c72;
+    --color-primario-700: #2b2b2b;
+    --color-primario-600: #652bdf;
+    --color-primario-500: #6a6a6a ;
+    /* 200 es el color de hover o mouse over */
+    --color-primario-200: #e4d7ff;
+    /*100 es el de fondo. Mientras más claro el color, el valor se indica más bajo, más cerca de 0 */
+    --color-primario-100: #bebebe;
+    --color-primario-70: #dfd1fb;
+    --color-primario-50: #e7eaed;
+    --color-primario-40: #f0eafc;
+    --color-primario-30: #FCFBFF;
+    --color-primario-0: #ffffff;
+}
+
+body{
+    background-color: var(--color-primario-30);
+    padding-top: 75px;
+}
+/* Menú */
+.content-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 1022px;
+    background-color: transparent;
+    border: none;
+}
+
+.btn-primary{
+    background-color: var(--color-primario-0);
+    border-radius: 100px;
+    border: 2px solid var(--color-primario-600);
+    padding: 6px 24px;
+    margin: 0px 4px;
+    height: 44px;
+    font-size: 14px;
+    font-weight: 500;
+    background-clip: padding-box; 
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.btn-primary:hover{
+    background-color: var(--color-primario-70);
+    border: 2px solid var(--color-primario-600);
+    color: var(--color-primario-900);
+    cursor: pointer;
+}
+
+.btn-secondary{
+    background-color: var(--color-primario-600);
+    border-radius: 100px;
+    border: 2px solid var(--color-primario-600);
+    padding: 6px 24px;
+    margin: 0px 4px;
+    height: 44px;
+    font-size: 14px;
+    color: var(--color-primario-0);
+    font-weight: 500;
+    background-clip: padding-box; 
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.btn-secondary:hover{
+    background-color: var(--color-primario-70);
+    border: 2px solid var(--color-primario-600);
+    cursor: pointer;
+    color: var(--color-primario-700);
+}
+
+.btn-menu-mobile{
+    display: none;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.btn-menu-mobile:focus, 
+.btn-menu-mobile:active {
+    outline: none;
+    background: transparent;
+    border: none;
+}
+
+.header{
+    background-color: var(--color-primario-0);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    height: 75px;
+    border-bottom: 1px solid var(--color-primario-50);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.header__actions{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: transparent;
+}
+
+.header__logo-container{
+    width: 128px;
+    height: 34px;
+}
+
+.header__logo-desktop{
+    width: 128px;
+    height: 34px;
+}
+
+.header__logo-mobile{
+    width: 34px;
+    height: 34px;
+    display: none;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.header__nav-list{
+    display: flex;
+    background-color: transparent;
+    height: 46px;
+    border-radius: 100px;
+    margin: 0px 4px;
+    padding: 6px 12px;
+    color: var(--color-primario-900);
+}
+
+.header__nav-item{
+    padding: 6px 24px;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--color-primario-900);
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header__nav-lastitem{
+    padding: 6px 24px;
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--color-primario-900);
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.header__nav-item:hover{
+    background-color: var(--color-primario-200);
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.header__nav-lastitem:hover{
+    background-color: var(--color-primario-200);
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.link{
+    text-decoration: none;
+}
+
+.separador{
+    color: var(--color-primario-700);
+    font-size: 24px;
+    font-weight: 100;
+    margin: 0px 15px;
+    background-color: transparent;
+}
+/*Hasta acá menú */
+
+/*Primer bloque - Banner chica */
+.banner-primer-seccion{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    background-color: transparent;
+    padding: 30px 0px;
+}
+
+.banner-primer-bloque{
+    max-width: 1161px;
+    width: 100%;
+    height: auto;
+}
+
+.banner-hero{
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 25px;
+}
+
+#separador-vuelo{
+    width: 100%;
+    height: 64px;
+    background-color: transparent;
+}
+
+#separador-vuelo2{
+    width: 100%;
+    height: 32px;
+    background-color: transparent;
+}
+
+.seccion-vuelo-titulo{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-primario-900);
+    text-align: center;
+    margin: 8px 0;
+}
+/*Hasta acá primer bloque - Banner chica */
+/* Sección vuelo de tu negocio: cards */
+#vuelo-de-tu-negocio{
+    max-width: 1022px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.action-card-container{
+    width: 100%;
+    max-width: 310px;
+    min-height: 242px;
+    height: auto;
+    background-color: var(--color-primario-0);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px;
+    margin: 12px 0 0;
+}
+
+.action-card-container:hover{
+    .card-icon-content{
+        color: var(--color-primario-900);
+    }
+}
+
+.card-icon-content{
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    padding: 19px;
+    color: var(--color-primario-600);
+    background-color: var(--color-primario-40);
+    border-radius: 8px;
+    font-size: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-title{
+    font-size: 24px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    color: var(--color-primario-700);
+}
+
+.card-paragraph{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+    color: var(--color-primario-500);
+}
+/* Hasta acá sección vuelo de tu negocio: cards */
+/*Promo banner Historias que vuelan */
+#separador-vuelo3{
+    width: 100%;
+    height: 29px;
+    background-color: transparent;
+}
+
+#promobanner-historias{
+    max-width: 1022px;
+    width: calc(100% - 40px); 
+    margin: 32px auto;
+    background-color: var(--color-primario-800);
+    border-radius: 32px;
+    overflow: hidden;
+}
+
+.promobanner-historias-contenedor{
+    width: 100%;
+    padding: 32px 48px; 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Tuve que hacer grupo para poder alinear los textos */
+.promobanner-text-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: start;
+    gap: 8px;
+}
+
+.heading-title{
+    font-size: 32px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    color: var(--color-primario-0);
+    line-height: 1.2;
+    margin: 0px;
+    padding-bottom: 0px;
+}
+
+.subtitle-banner {
+    color: var(--color-primario-0);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.promobanner-historias-button{
+    display: flex;
+    align-items: center;
+}
+
+.btn-primary-dark{
+    background-color: var(--color-primario-0);
+    border-radius: 100px;
+    border: 2px solid var(--color-primario-0);
+    padding: 6px 24px;
+    margin: 0px 4px;
+    height: 44px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-primario-600);
+    background-clip: padding-box; 
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.btn-primary-dark:hover{
+    background-color: var(--color-primario-900);
+    border: 2px solid var(--color-primario-900);
+    color: var(--color-primario-70);
+    cursor: pointer;
+}
+/*Hasta acá promo banner Historias que vuelan */
+/* Comienza sección de órdenes sobre métodos de cobro ideal */
+.separador-vuelo4{
+    width: 100%;
+    height: 16px;
+    background-color: transparent;
+}
+.medio-cobro-container{
+    max-width: 1022px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.paragraph-medio-cobro{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+    color: var(--color-primario-500);
+    text-align: center;
+    margin: 0 0 12px;
+    line-height: 1.5rem;
+}
+.contenedor-modulo-central {
+    width: calc(100% - 40px);
+    max-width: 1022px;
+    background-color: var(--color-primario-0);
+    border-radius: 32px;
+    display: flex;
+    flex-direction: row;
+    align-items: center; 
+    justify-content: space-between;
+    padding: 48px;
+    margin: 32px auto;
+    gap: 40px;
+}
+
+
+.columna-izquierda-cobro {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.columna-derecha-cobro {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-qr-responsive {
+    width: 100%;
+    max-width: 750px; 
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+.cobro-qr-button {
+    width: fit-content;
+}
+.btn-secondary--qr{
+background-color: var(--color-primario-600);
+    border-radius: 100px;
+    border: 2px solid var(--color-primario-600);
+    padding: 6px 24px;
+    margin: 0px 4px;
+    height: 44px;
+    font-size: 14px;
+    color: var(--color-primario-0);
+    font-weight: 600;
+    background-clip: padding-box; 
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    appearance: none;
+    -webkit-appearance: none;
+}
+.btn-secondary--qr:hover{
+    background-color: var(--color-primario-800);
+    border: 2px solid var(--color-primario-800);
+    color: var(--color-primario-70);
+    cursor: pointer;
+}
+
+.card-title--center{
+    font-size: 30px;
+    font-weight: 600;
+    font-family: 'Inter', sans-serif;
+    line-height: 24px;
+    color: var(--color-primario-700);
+    margin: 0 0 24px;
+}
+/* Hasta acá sección central */
+/* FOOTER */
+.footer {
+    background-color: var(--color-primario-0);
+    padding: 80px 20px 40px;
+    margin-top: 100px;
+    border-top: 1px solid var(--color-primario-50);
+}
+
+.footer__container {
+    max-width: 1022px;
+    margin: 0 auto;
+}
+
+.footer__grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    
+}
+
+.footer__column {
+    flex: 1;
+}
+
+.footer__logo-v {
+    width: 40px;
+    margin-bottom: 20px;
+}
+
+.footer__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--color-primario-900);
+    margin-bottom: 20px;
+}
+
+.footer__list {
+    list-style: none;
+    padding: 0;
+}
+
+.footer__list li {
+    margin-bottom: 12px;
+}
+
+.footer__list a {
+    text-decoration: none;
+    color: var(--color-primario-700);
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.footer__list a:hover {
+    color: var(--color-primario-600);
+}
+
+.footer__bottom-line {
+    margin-top: 60px;
+    border-top: 1px solid var(--color-primario-50);
+    width: 100%;
+}
+
+/*---------------------------------------- */
+/* Media Queries */
+@media (width < 980px){
+    /*Menu */
+    .content-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 100vw;
+        position: relative;
+        height: 100%;
+        padding: 0px;
+    }
+    .header__nav-list, .header__nav-item, .header__nav-lastitem, .header__actions, .separador, .header__logo-container, .header__logo-desktop , .btn-menu, .btn-primary, .btn-secondary{
+        display: none;
+    }
+    .content-container-mobile {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        position: relative;
+        height: 75px;
+        padding: 0 15px;
+    }
+    .header__logo-mobile {
+        display: block;
+        width: 34px;
+        height: 34px;
+        margin: 0 auto;
+    }
+    .btn-menu-mobile{
+        display: flex;
+        position: absolute;
+        transform: translateY(-50%);
+        left: 20px;
+        top: 50%;
+        font-size: 35px;
+        font-weight: 500;
+        color: var(--color-primario-700);
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+/*Hasta acá menú móvil */
+/* Primer bloque - Banner chica */
+    .banner-primer-seccion{
+        padding: 0px;
+    }
+    .banner-hero{
+        border-radius: 0px;
+        padding: 0px 20px;
+    }
+    #separador-vuelo{
+        width: 100%;
+        height: 34px;
+        background-color: var(--color-primario-0);
+    }
+    .seccion-vuelo-titulo{
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-primario-900);
+    text-align: center;
+    padding: 0px 40px;
+}
+/* Hasta acá primer bloque - Banner chica */
+/* Sección vuelo de tu negocio: cards */
+    #vuelo-de-tu-negocio {
+        flex-direction: column; 
+        align-items: center;
+        gap: 20px; 
+    }
+    .action-card-container {
+        max-width: 100%;
+        height: auto;
+        max-height: none;
+        min-height: 0;
+    }
+/* Hasta acá sección vuelo de tu negocio: cards */
+}
+
+@media (width < 766px){
+    /* Primer bloque - Banner chica */
+    .seccion-vuelo-titulo{
+        font-size: 30px;
+        font-weight: 700;
+        color: var(--color-primario-900);
+        text-align: center;
+    }
+    /* Hasta acá primer bloque - Banner chica */
+    /* Sección vuelo de tu negocio: cards */
+    #vuelo-de-tu-negocio {
+        flex-wrap: wrap;
+        flex-direction: column; 
+        align-items: flex-start;
+        justify-content: space-evenly;
+        padding: 24px;
+        margin: 12px;
+        gap: 16px;
+        min-height: 184px;
+        border-radius: 16px;
+    }
+    .action-card-container {
+        max-width: 100%;
+        min-height: 194px;
+        height: auto; 
+        margin: 12px 0 0;
+        padding: 24px;
+        gap: 16px;
+    }
+    .card-icon-content{
+        width: 62px;
+        height: 62px;
+        font-size: 20px;
+        padding: 19px;
+    }
+    .card-title{
+        font-size: 20px;
+    }
+    .card-paragraph{
+        font-size: 16px;
+    }
+/* Hasta acá sección vuelo de tu negocio: cards */
+    #promobanner-historias{
+        width: auto;
+        margin: 12px;
+    }
+    .promobanner-historias-contenedor{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        padding: 32px;
+        width: 100%;
+    }
+    .promobanner-text-group {
+        width: 100%;
+    }
+    .promobanner-historias-button{
+        width: 100%;
+    }
+    .btn-primary-dark{
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        height: 54px; 
+        border-radius: 100px;
+        margin: 0;
+        font-size: 16px;
+        font-weight: 700;
+        box-sizing: border-box;
+    }
+
+/* Módulo central */
+    .contenedor-modulo-central{
+        flex-direction: column-reverse; /* Esto me deja poner la 'columna-derecha' (imagen) ARRIBA */
+        padding: 32px 20px;
+        gap: 24px;
+    }
+    .contenedor-modulo-central--reverse {
+        flex-direction: column-reverse; 
+    }
+    .columna-izquierda-cobro, 
+    .columna-derecha-cobro{
+        width: 100%;
+        align-items: flex-start;
+        text-align: left;
+    }
+    .overlay-img, .img-qr-responsive {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+    .cobro-qr-button {
+        width: 100%;
+    }
+    .btn-secondary--qr {
+        width: 100%;
+        justify-content: center;
+        height: 54px;
+    }
+    /* Hasta acá módulo central */
+    /* FOOTER */
+    .footer__grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px 0;
+    }
+
+    .footer__column {
+        flex: 0 0 50%; 
+        padding-right: 15px;
+        box-sizing: border-box;
+    }
+
+    .footer__title {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .footer__logo-row {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+}
+
+/* Para invertir las columnas del bloque central */
+@media (min-width: 767px) {
+    .contenedor-modulo-central--reverse {
+        flex-direction: row-reverse; 
+    }
+}

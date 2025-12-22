@@ -3,11 +3,192 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Practico Intermedio</title>
+    <link rel="stylesheet" href="./styles.css">
+
+
 </head>
 <body>
-    <h1>Proyecto personal_2</h1>
-    <h3>Veamos si nos deja trabajar</h3>
-    <h2>no se si funcionará</h2>
+    <header class="header">
+    <div class="content-container">
+        <button class="btn-menu-mobile">
+            <i class="bi bi-list"></i>
+        </button>
+        <img class="header__logo-mobile" src="./images/logo-nave-mobile.jpeg" alt="logo">
+
+        <div class="header__logo-container">
+            <img class="header__logo-desktop" src="./images/logo-nave.jpg" alt="logo">
+        </div>
+            <nav>
+                <ul class="header__nav-list">
+                    <li class="header__nav-item"><a class="link" href="#">Medios de cobro</a></li>
+                    <li class="header__nav-item"><a class="link" href="#">Más soluciones</a></li>
+                    <li class="header__nav-lastitem"><a class="link" href="#">Beneficios</a></li>
+                </ul>
+            </nav>
+            <div>
+                <span class="separador">|</span>
+            </div>
+            <div class="header__actions">
+                <button>
+                    <a class="btn-primary link" href="#">Espacio Nave</a>
+                </button>
+                <button>
+                    <a class="btn-secondary link" href="#">Entrar a Nave</a>
+                </button>
+            </div>
+        </div>
+    </header>
+    <section class="banner-primer-seccion">
+        <div class="banner-primer-bloque">
+                <img class="banner-hero" loading="lazy" width="912" height="274" src="./images/Bannner-hero-tu-negocio-vuela.png" alt="Bannner-hero-tu-negocio-vuela.png" title="Bannner-hero-tu-negocio-vuela.png">
+        </div>
+    </section>
+    <div id="separador-vuelo">
+    </div>
+    <div>
+        <h2 class="seccion-vuelo-titulo">Te damos la bienvenida al vuelo de tu negocio</h2>
+    </div>
+    <div id="separador-vuelo2">
+    </div>
+    <section id="vuelo-de-tu-negocio">
+    <div class="action-card-container">
+        <div class="card-icon-content">
+            <i class="bi bi-piggy-bank"></i>
+        </div>
+        <h2 class="card-title">Elegí cuándo acreditar tus ventas</h2>
+        <p class="card-paragraph">Lo hacés desde la plataforma Nave en pocos clicks.</p>
+    </div>
+    <div class="action-card-container">
+        <div class="card-icon-content">
+            <i class="bi bi-bar-chart"></i>
+        </div>
+        <h2 class="card-title">Ganás más con costos bajos</h2>
+        <p class="card-paragraph">Los costos por cobro son bajos para que tu negocio crezca.</p>
+    </div>
+    <div class="action-card-container">
+        <div class="card-icon-content">
+            <i class="bi bi-coin"></i>
+        </div>
+        <h2 class="card-title">Vendés más con promos a tu medida</h2>
+        <p class="card-paragraph">Ofrecé nuestras promos cuando pagan en tu negocio.</p>
+    </div>
+    </section>
+    <div id="separador-vuelo3">
+    </div>
+    <section id="promobanner-historias">
+        <div class="promobanner-historias-contenedor">
+            <div class="promobanner-text-group">
+                <h2 class="heading-title">Historias que vuelan</h2>
+                <span class="subtitle-banner">Conocé a los comercios que eligen Nave todos los días 💜</span>
+            </div>
+            <div class="promobanner-historias-button">
+                    <a class="btn-primary-dark link" href="#">Conocer más</a>
+            </div>
+        </div>
+    </section>
+        <div id="separador-vuelo3">
+        </div>
+        <h2 class="seccion-vuelo-titulo">Encontrá el medio de cobro ideal</h2>
+    </div>
+        <div id="separador-vuelo4">
+        </div>
+    <div class="medio-cobro-container">
+        <p class="paragraph-medio-cobro">Elegí las opciones que mejor se ajustan a tu negocio.</p>
+    </div>
+    <section class="contenedor-modulo-central">
+    <div class="columna-izquierda-cobro">
+        <h2 class="card-title--center">QR</h2>
+        <p class="card-paragraph">Ideal para cobrar en tu local o desde donde prefieras sin manejar efectivo.</p>
+        <div class="cobro-qr-button">
+            <a class="btn-secondary--qr link" href="#">Conocer más</a>
+        </div>
+    </div>
+    <div class="columna-derecha-cobro">
+        <img class="img-qr-responsive" loading="lazy" src="./images/Galicia-Mobile-PNG.png" alt="QR Nave">
+    </div>
+    </section>
+    <section class="contenedor-modulo-central contenedor-modulo-central--reverse">
+    <div class="columna-izquierda-cobro">
+        <h2 class="card-title--center">Terminal Nave Point</h2>
+        <p class="card-paragraph">Aceptá pagos con tarjetas de débito y crédito en tu local de forma rápida y segura.</p>
+        <div class="cobro-qr-button">
+            <a class="btn-secondary--qr link" href="#">Conocer más</a>
+        </div>
+    </div>
+    <div class="columna-derecha-cobro">
+        <img class="overlay-img" loading="lazy" width="912" height="274" src="./images/img_terminal.png" alt="terminal nave point" title="nave point">
+    </div>
+    </section>
+    <section class="contenedor-modulo-central">
+    <div class="columna-izquierda-cobro">
+        <h2 class="card-title--center">Link de pago</h2>
+        <p class="card-paragraph">La forma más fácil de vender por chat y redes sociales. Compartí el link y cobrá desde cualquier lugar.</p>
+        <div class="cobro-qr-button">
+            <a class="btn-secondary--qr link" href="#">Conocer más</a>
+        </div>
+    </div>
+    <div class="columna-derecha-cobro">
+        <img class="img-qr-responsive" loading="lazy" src="./images/img_link.png" alt="Lin de pago Nave">
+    </div>
+    </section>
+        <section class="contenedor-modulo-central contenedor-modulo-central--reverse">
+    <div class="columna-izquierda-cobro">
+        <h2 class="card-title--center">Tienda online</h2>
+        <p class="card-paragraph">Ofrecé una experiencia de pago sin fricciones aceptando pagos con todos los medios de cobro.</p>
+        <div class="cobro-qr-button">
+            <a class="btn-secondary--qr link" href="#">Conocer más</a>
+        </div>
+    </div>
+    <div class="columna-derecha-cobro">
+        <img class="overlay-img" loading="lazy" width="912" height="274" src="./images/img_tiendaonline.png" alt="tienda online" title="tienda online">
+    </div>
+    </section>
+    <footer class="footer">
+    <div class="footer__container">
+        <div class="footer__logo-row">
+            <img src="./images/logo-nave-mobile.jpeg" alt="Logo Nave" class="footer__logo-v">
+        </div>
+
+        <div class="footer__grid">
+            <div class="footer__column">
+                <h3 class="footer__title">Nave</h3>
+                <ul class="footer__list">
+                    <li><a href="#">Cobrá con Nave</a></li>
+                    <li><a href="#">Entrar a Nave</a></li>
+                    <li><a href="#">El blog de Nave</a></li>
+                    <li><a href="#">Empezar a cobrar</a></li>
+                    <li><a href="#">Abrir cuenta en Galicia</a></li>
+                    <li><a href="#">Cobranzas integradas</a></li>
+                    <li><a href="#">Nave Developers</a></li>
+                    <li><a href="#">Integraciones</a></li>
+                </ul>
+            </div>
+            <div class="footer__column">
+                <h3 class="footer__title">Medios de cobro</h3>
+                <ul class="footer__list">
+                    <li><a href="#">Cobrá con QR</a></li>
+                    <li><a href="#">Cobrá por tu tienda online</a></li>
+                    <li><a href="#">Cobrá con Link de pago</a></li>
+                    <li><a href="#">Cobrá con Nave Point</a></li>
+                </ul>
+            </div>
+            <div class="footer__column">
+                <h3 class="footer__title">Beneficios</h3>
+                <ul class="footer__list">
+                    <li><a href="#">Promociones</a></li>
+                    <li><a href="#">Mapa de Nave</a></li>
+                </ul>
+            </div>
+            <div class="footer__column">
+                <h3 class="footer__title">Te puede interesar</h3>
+                <ul class="footer__list">
+                    <li><a href="#">Galicia</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom-line"></div>
+    </div>
+</footer>
 </body>
-</html>branch -M main
+</html>
